@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150" fill="none">
+  <defs>
+    <linearGradient id="goldArcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8E8C5"/>
+      <stop offset="50%" stop-color="#C58A16"/>
+      <stop offset="100%" stop-color="#8A5A12"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 150 C 0 67 67 0 150 0" stroke="url(#goldArcGrad)" stroke-width="2" fill="none"/>
+  <path d="M0 135 C 0 60 60 0 135 0" stroke="url(#goldArcGrad)" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
+  <path d="M0 120 C 0 53 53 0 120 0" stroke="url(#goldArcGrad)" stroke-width="1.5" fill="none"/>
+  <circle cx="75" cy="75" r="4" fill="url(#goldArcGrad)"/>
+</svg>

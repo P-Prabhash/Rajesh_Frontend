@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <defs>
+    <linearGradient id="goldGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8E8C5"/>
+      <stop offset="40%" stop-color="#E4B65D"/>
+      <stop offset="70%" stop-color="#C58A16"/>
+      <stop offset="100%" stop-color="#96620A"/>
+    </linearGradient>
+    <linearGradient id="darkGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#96620A"/>
+      <stop offset="100%" stop-color="#4A2E05"/>
+    </linearGradient>
+  </defs>
+  <polygon points="60,6 114,60 60,114 6,60" fill="url(#darkGold)" stroke="url(#goldGrad1)" stroke-width="3"/>
+  <polygon points="60,14 106,60 60,106 14,60" fill="#241A16" stroke="url(#goldGrad1)" stroke-width="1.5"/>
+  <path d="M 30,60 C 35,40 50,30 60,30 C 70,30 85,40 90,60 C 85,80 70,90 60,90 C 50,90 35,80 30,60 Z" fill="none" stroke="url(#goldGrad1)" stroke-width="1" stroke-dasharray="2,2"/>
+  <path d="M60 26 L74 44 L60 52 L46 44 Z" fill="url(#goldGrad1)"/>
+  <circle cx="60" cy="38" r="4" fill="#FFFFFF"/>
+  <path d="M52 54 L68 54 L72 72 L48 72 Z" fill="url(#goldGrad1)"/>
+  <rect x="44" y="74" width="32" height="4" rx="2" fill="url(#goldGrad1)"/>
+  <path d="M60 18 L61.5 22 L65.5 23.5 L61.5 25 L60 29 L58.5 25 L54.5 23.5 L58.5 22 Z" fill="#FFF8ED"/>
+  <path d="M28 58 L29 60 L31 60.5 L29 61 L28 63 L27 61 L25 60.5 L27 60 Z" fill="url(#goldGrad1)"/>
+  <path d="M92 58 L93 60 L95 60.5 L93 61 L92 63 L91 61 L89 60.5 L91 60 Z" fill="url(#goldGrad1)"/>
+</svg>

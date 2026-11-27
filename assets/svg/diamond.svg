@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <path d="M12 2L2 9L12 22L22 9L12 2Z" fill="url(#diamondGrad)" stroke="#96620A" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M2 9H22" stroke="#FFF" stroke-width="1.2" stroke-opacity="0.6"/>
+  <path d="M7 9L12 2L17 9L12 22L7 9Z" fill="none" stroke="#FFF" stroke-width="1" stroke-opacity="0.5"/>
+  <defs>
+    <linearGradient id="diamondGrad" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8E8C5"/>
+      <stop offset="50%" stop-color="#C58A16"/>
+      <stop offset="100%" stop-color="#8A5A12"/>
+    </linearGradient>
+  </defs>
+</svg>

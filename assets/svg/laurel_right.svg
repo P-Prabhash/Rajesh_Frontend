@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" fill="none">
+  <defs>
+    <linearGradient id="laurelGradR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8E8C5"/>
+      <stop offset="50%" stop-color="#C58A16"/>
+      <stop offset="100%" stop-color="#8A5A12"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 90 C 50 80 80 50 90 10" stroke="url(#laurelGradR)" stroke-width="2" fill="none"/>
+  <path d="M60 70 C 70 60 65 50 55 55 Z" fill="url(#laurelGradR)"/>
+  <path d="M70 45 C 80 35 75 25 65 30 Z" fill="url(#laurelGradR)"/>
+  <path d="M80 25 C 90 15 85 5 75 10 Z" fill="url(#laurelGradR)"/>
+</svg>
